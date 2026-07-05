@@ -1,0 +1,2 @@
+#!/bin/bash
+node /workspaces/project-1-Haroon.Ali/.understand-anything-plugin/index.js "$@"
